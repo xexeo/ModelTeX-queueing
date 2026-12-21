@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>modeltex-queueing — Sistemas e Redes de Filas em LaTeX e TikZ</title>
+  <meta name="description" content="Diagramas de Sistemas e Redes de Filas (Kleinrock, 1975–1976; M/M/1, M/M/c, redes de Jackson abertas e fechadas, filas em série e com realimentação) em LaTeX e TikZ sobre modeltex-base (OMG DD 1.1).">
+  <meta name="author" content="Geraldo Xexéo">
+  <link rel="alternate" hreflang="en" href="https://xexeo.github.io/ModelTeX-queueing/">
+  <link rel="alternate" hreflang="pt-BR" href="https://xexeo.github.io/ModelTeX-queueing/pt/">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="nav-brand" href="./">
+        <img src="../favicon.svg" alt="Ícone modeltex-queueing">
+        <span>ModelTeX<span class="suffix">-queueing</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#overview">Visão Geral</a>
+        <a href="#quickref">Referência Rápida</a>
+        <a href="#references">Referências</a>
+        <a href="https://github.com/xexeo/ModelTeX-queueing">GitHub</a>
+        <a class="nav-hub" href="https://xexeo.github.io/ModelTeX/pt/">ModelTeX</a>
+        <span class="lang-switch" aria-label="Idioma">
+          <a href="../"><span class="flag flag-us"></span>EN</a>
+          <a href="./" aria-current="page"><span class="flag flag-br"></span>PT-BR</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-logo-wrap"><img class="hero-logo" src="../logo.svg" alt="Logo modeltex-queueing"></div>
+        <div class="badges">
+          <span class="badge">Em desenvolvimento · v0.1.0-dev</span>
+          <span class="badge">OMG DD 1.1 · modeltex-base</span>
+          <span class="badge">Kleinrock · Kendall · Redes de Jackson</span>
+          <span class="badge">pdfLaTeX e LuaLaTeX</span>
+        </div>
+        <h1>Sistemas e redes de filas em LaTeX e TikZ</h1>
+        <p class="lead">Desenhe <strong>Sistemas e Redes de Filas</strong> clássicos de engenharia de desempenho (Kleinrock, 1975–1976) — buffers abertos à esquerda, estações mono e multisservidor (M/M/1, M/M/c), centros de atraso, chegadas/saídas e probabilidades de roteamento em redes de Jackson abertas e fechadas — sobre <code>modeltex-base</code> (OMG DD 1.1).</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/xexeo/ModelTeX-queueing">GitHub</a>
+          <a class="btn btn-secondary" href="#overview">Manual (em breve)</a>
+          <a class="btn btn-secondary" href="#quickref">Referência rápida</a>
+          <a class="btn btn-secondary" href="https://xexeo.github.io/ModelTeX/pt/">ModelTeX</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="overview">
+      <div class="wrap">
+        <h2 class="sec-title">Arquitetura e Elementos de Filas Planejados</h2>
+        <p class="sec-sub">Em implementação ativa segundo o padrão de programação literária da família ModelTeX (<code>modeltex-queueing.dtx</code>).</p>
+        <div class="cards-3">
+          <article class="card">
+            <span class="pill-tag">Estações</span>
+            <h3>Filas, Servidores e Centros de Atraso</h3>
+            <p>Buffers fatiados abertos à esquerda, servidores circulares (&mu;), estações compostas M/M/1 e M/M/c, nós de atraso de infinitos servidores e fontes/sumidouros.</p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">Redes</span>
+            <h3>Roteamento Aberto, Fechado e Realimentação</h3>
+            <p>Filas em série, ramificações probabilísticas, laços de retorno, barras fork/join e modelos fechados de servidor central.</p>
+          </article>
+          <article class="card">
+            <span class="pill-tag">OMG DD 1.1</span>
+            <h3>Modo Monocromático e Verificação</h3>
+            <p>Construído sobre <code>modeltex-base</code> com personalização local/global, modo estritamente P&amp;B <code>[monochrome]</code> e testes em pdfLaTeX e LuaLaTeX.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quickref">
+      <div class="wrap">
+        <h2 class="sec-title">Referência Rápida (API Planejada)</h2>
+        <p class="sec-sub">Ambiente: <code>\begin{queueingdiagram}[opções] ... \end{queueingdiagram}</code>. A referência completa de comandos e os exemplos compilados serão publicados na <code>v0.1.0</code>.</p>
+      </div>
+    </section>
+
+    <section class="alt" id="references">
+      <div class="wrap">
+        <h2 class="sec-title">Referências, Padrões e Ferramentas</h2>
+        <p class="sec-sub">Literatura fundamental de teoria das filas e padrões ligados ao <code>modeltex-queueing</code>.</p>
+        <ul>
+          <li><a href="https://doi.org/10.1287/opre.5.4.518" target="_blank" rel="noopener">Jackson, J. R. (1957). Networks of Waiting Lines. Operations Research, 5(4), 518–521 (DOI: 10.1287/opre.5.4.518)</a></li>
+          <li><a href="https://doi.org/10.1214/aoms/1177728975" target="_blank" rel="noopener">Kendall, D. G. (1953). Stochastic Processes Occurring in the Theory of Queues. Annals of Mathematical Statistics, 24(3), 338–354 (DOI: 10.1214/aoms/1177728975)</a></li>
+          <li>Kleinrock, L. (1975–1976). <em>Queueing Systems</em> (Vol. 1: Theory; Vol. 2: Computer Applications). John Wiley &amp; Sons (sem DOI).</li>
+          <li><a href="https://www.omg.org/spec/DD/1.1/" target="_blank" rel="noopener">OMG Diagram Definition (DD) 1.1 Specification</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://xexeo.github.io/assets/header.js" defer></script>
+  <script src="https://xexeo.github.io/ModelTeX/assets/modeltex-chrome.js" defer></script>
+  <script src="https://xexeo.github.io/assets/footer.js" defer></script>
+</body>
+</html>
